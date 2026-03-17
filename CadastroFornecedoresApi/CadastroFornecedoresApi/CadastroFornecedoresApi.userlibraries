@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eclipse-userlibraries>
+  <library name="gson-2.13.1">
+    <archive path="C:/Users/Davi/Downloads/gson-2.13.1.jar" />
+  </library>
+  <library name="postgresql-42.7.10">
+    <archive path="C:/Users/Davi/Downloads/postgresql-42.7.10.jar" />
+  </library>
+</eclipse-userlibraries>
+
